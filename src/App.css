@@ -1,0 +1,34 @@
+.App {
+  text-align: center;
+}
+
+.todo-btn , .todo-card{
+  transition: all .2s;
+}
+.todo-btn:hover{
+  background-color: rgb(167, 167, 167) !important;
+}
+
+.todo-card:hover{
+  padding-bottom: 10px !important;
+  padding-top:10px  !important;
+}
+
+
+@font-face {
+  font-family: 'Playpen Sans Arabic';
+  src: url('../public/fonts/PlaypenSansArabic-Medium.ttf') format('truetype');
+  font-weight: medium;
+}
+
+@font-face {
+  font-family: 'Playpen Sans Arabic';
+  src: url('../public/fonts/PlaypenSansArabic-Bold.ttf') format('truetype');
+  font-weight: bold;
+}
+
+@font-face {
+  font-family: 'Playpen Sans Arabic';
+  src: url('../public/fonts/PlaypenSansArabic-Light.ttf') format('truetype');
+  font-weight: light;
+}
